@@ -1,0 +1,24 @@
+.cnt6{
+    text-align: center;
+    /* margin-left: 100px; */
+}
+.line{
+    width: 550px;
+    margin-left:580px;
+    background-color: black;           
+}
+.start{
+    margin-right: 410px;
+    color: grey;
+
+} 
+.para1{
+    margin-left: 20px;
+}
+/* .btn11{
+    width: 150px;
+    height: 50px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: gray;
+} */
